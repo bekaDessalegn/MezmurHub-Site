@@ -46,8 +46,26 @@ export default function Home() {
 
         {/* Quick Links */}
         <div className="bg-white p-8 rounded-lg shadow-md border-2 border-[#D4AF37]">
-          <h2 className="text-2xl font-bold text-[#3E2723] mb-4 text-center">Legal Information</h2>
+          <h2 className="text-2xl font-bold text-[#3E2723] mb-4 text-center">Quick Links</h2>
           <div className="flex flex-wrap justify-center gap-4">
+            <Link
+              href="/contact"
+              className="px-6 py-3 bg-[#D4AF37] text-[#3E2723] font-semibold rounded-lg hover:bg-[#C9A030] transition-colors"
+            >
+              Contact Us
+            </Link>
+            <Link
+              href="/support"
+              className="px-6 py-3 bg-[#D4AF37] text-[#3E2723] font-semibold rounded-lg hover:bg-[#C9A030] transition-colors"
+            >
+              Support
+            </Link>
+            <Link
+              href="/about"
+              className="px-6 py-3 bg-[#D4AF37] text-[#3E2723] font-semibold rounded-lg hover:bg-[#C9A030] transition-colors"
+            >
+              About the App
+            </Link>
             <Link
               href="/terms"
               className="px-6 py-3 bg-[#D4AF37] text-[#3E2723] font-semibold rounded-lg hover:bg-[#C9A030] transition-colors"
@@ -59,12 +77,6 @@ export default function Home() {
               className="px-6 py-3 bg-[#D4AF37] text-[#3E2723] font-semibold rounded-lg hover:bg-[#C9A030] transition-colors"
             >
               Privacy Policy
-            </Link>
-            <Link
-              href="/about"
-              className="px-6 py-3 bg-[#D4AF37] text-[#3E2723] font-semibold rounded-lg hover:bg-[#C9A030] transition-colors"
-            >
-              About the App
             </Link>
           </div>
         </div>
